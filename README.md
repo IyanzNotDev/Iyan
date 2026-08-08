@@ -66,11 +66,5 @@ Beberapa repository di profil ini cuma hasil iseng-iseng belajar dan **belum ten
 
 ---
 
-## 📫 Kontak
-
-Kalau mau ngobrol soal belajar coding bareng, boleh banget mampir!
-
----
-
 ⭐ *Masih newbie, tapi sema
 ngat belajar jalan terus.*
